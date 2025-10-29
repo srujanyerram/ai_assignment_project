@@ -1,0 +1,79 @@
+[
+  {
+    "title": "Egg Onion Curry",
+    "ingredients": [
+      "egg",
+      "onion",
+      "salt",
+      "turmeric",
+      "chili powder",
+      "oil"
+    ],
+    "steps": [
+      "Boil eggs and peel them.",
+      "Slice and fry onions until golden.",
+      "Add spices and a little water, simmer.",
+      "Add eggs and cook for 5 minutes."
+    ]
+  },
+  {
+    "title": "Onion Omelette",
+    "ingredients": [
+      "egg",
+      "onion",
+      "salt",
+      "pepper",
+      "oil"
+    ],
+    "steps": [
+      "Beat eggs with chopped onions and seasoning.",
+      "Pour on hot pan and cook until set."
+    ]
+  },
+  {
+    "title": "Vegetable Stir Fry",
+    "ingredients": [
+      "carrot",
+      "capsicum",
+      "onion",
+      "salt",
+      "soy sauce",
+      "oil"
+    ],
+    "steps": [
+      "Chop vegetables.",
+      "Stir fry on high heat with seasoning."
+    ]
+  },
+  {
+    "title": "Egg Fried Rice",
+    "ingredients": [
+      "egg",
+      "rice",
+      "onion",
+      "soy sauce",
+      "oil",
+      "salt"
+    ],
+    "steps": [
+      "Scramble eggs and set aside.",
+      "Fry onions, add rice and soy sauce, mix eggs in."
+    ]
+  },
+  {
+    "title": "Masala Omelette",
+    "ingredients": [
+      "egg",
+      "onion",
+      "tomato",
+      "green chili",
+      "salt",
+      "coriander",
+      "oil"
+    ],
+    "steps": [
+      "Beat eggs with chopped veg and spices.",
+      "Cook on pan until done."
+    ]
+  }
+]
